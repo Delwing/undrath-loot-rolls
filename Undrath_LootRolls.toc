@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: Undrath Loot Rolls
+## Notes: A customizable replacement for Blizzard's Need / Greed / Pass loot roll frames. /ulr to configure.
+## Author: Piotr Wilczynski
+## Version: @project-version@
+# Set this to the CurseForge project ID once the project exists (remove the leading "# "):
+# ## X-Curse-Project-ID: 000000
+## Category: Inventory
+## SavedVariables: Undrath_LootRollsDB
+## OptionalDeps: EllesmereUI, Pawn
+## IconTexture: Interface\AddOns\Undrath_LootRolls\media\icon.png
+## AddonCompartmentFunc: Undrath_LootRolls_OnAddonCompartmentClick
+
+Core.lua
+Rolls.lua
+Window.lua
+Duel.lua
+Compact.lua
+Config.lua
+Ellesmere.lua

@@ -1,0 +1,14 @@
+package-as: Undrath_LootRolls
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - .idea
+  - .github
+  - .gitignore
+  - .gitattributes
+  - .pkgmeta
+  - CHANGELOG.md
+  - CLAUDE.md
